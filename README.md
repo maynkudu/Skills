@@ -1,5 +1,7 @@
 # Agent Skills
 
+This repository is maintained by maynkudu as a separate skills collection. The skills and project descriptions were authored by Meng To and are preserved with their original names and attribution. First-person statements below refer to Meng To.
+
 These are the skills I open sourced from my landing pages, games and films. Give a linked `SKILL.md` to Codex, Claude Code or Cursor with the page or scene you want to build.
 
 At [DesignCode](https://designcode.io), I teach courses on using AI tools to build apps and games.
